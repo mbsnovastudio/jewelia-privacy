@@ -16,34 +16,33 @@
 </head>
 <body>
 <h1>Jewelia - Privacy Policy</h1>
-<p class="muted">Developer: MBS Nova Studio &middot; App: Jewelia (com.mbsgames.jewelia) &middot; Effective date: 2026-12-27
+<p class="muted">Developer: MBS Nova Studio &middot; App: Jewelia (com.mbsgames.jewelia) &middot; Effective date: 2027-01-02
 &middot; <a href="#tr">Türkçe</a> &middot; <a href="/privacidade/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></p>
 
 <h2>Summary</h2>
 <p>Jewelia is a free puzzle game. It shows ads (Google AdMob) and offers optional in-app purchases (Google Play or
-the App Store). The game has no account. Your progress stays on your device (from version 1.7 you can also keep a copy in your own Google Play Games or iCloud account, only if you turn this on). From version 1.4 the game records anonymous gameplay
+the App Store). The game has no account. Your progress stays on your device (from version 1.7 you can also keep a copy in your own Google Play Games or iCloud account, only if you turn this on). From version 1.4 the game records gameplay
 statistics with Google Analytics for Firebase, only where no consent is required or you have allowed it. The ad
 service collects some device data to show and measure ads, and the purchase library reports purchase-system diagnostics
 to Unity, as described below.</p>
 
 <h2>Data stored on your device</h2>
-<p>Your progress (unlocked levels, stars, scores, coins, boosters, lives (before version 1.11), daily reward progress, the settings for sound,
-music and vibration, which tutorials you have seen, whether you bought "No Ads" or a pack, whether your Royal Club subscription is active and until when, and the transaction
-numbers of your purchases so that a purchase is never counted twice; from version 1.7 also your progress in the timed events: Crown Race points and reward tiers, Weekend Streak days and how many reward doublings you used today; from version 1.8 also your Jeweler's Workshop gems and crafted pieces, and how many times in a row you lost a level, for the free hammer offer; from version 1.12 also the selected look of the game) is saved only in the app's private storage on
-your device. We do not receive it. You can delete it by clearing the app's data in your device settings or by
+<p>Your progress (unlocked levels, stars, scores, coins, boosters, lives (before version 1.11), daily reward, castle, quest and achievement progress, the settings for sound, music, vibration, language, notifications and cloud save, which tutorials you have seen, whether you bought "No Ads" or a pack, whether your Royal Club subscription is active and until when, and the transaction
+numbers of your purchases so that a purchase is never counted twice; from version 1.7 also your progress in the timed events: Crown Race points and reward tiers, Weekend Streak days and how many reward doublings you used today; from version 1.8 also your Jeweler's Workshop gems and crafted pieces, and how many times in a row you lost a level, for the free hammer offer; from version 1.10 also your season progress; from version 1.12 also the selected look of the game) is saved in the app's private storage on your device. We do not receive it. If backup is on in your device settings, Google or Apple may also keep a copy in your own device backup until you delete it. You can delete it from your device by clearing the app's data in your device settings or by
 uninstalling the app.</p>
 
 <h2>Advertising (Google AdMob)</h2>
 <p>The game shows ads through the Google Mobile Ads SDK: optional rewarded ads that you choose to watch (for example
-+3 moves) and, from level 20 on, occasional full-screen ads between levels. To serve, measure and protect
++3 moves) and, from level 25 on (level 20 in versions before 1.10), occasional full-screen ads between levels. The ads are loaded in advance, so the data below is sent while the game is running even if you never watch an ad or have bought "No Ads" or the Royal Club. To serve, measure and protect
 these ads, Google's SDK collects and shares with Google:</p>
 <ul>
   <li><b>IP address</b>, which may be used to estimate your general (not precise) location;</li>
   <li><b>Device identifiers</b>: on Android the advertising ID and the app set ID; on iPhone the identifier for
   vendors and, only if you allow tracking in Apple's App Tracking Transparency prompt, the advertising identifier
-  (IDFA);</li>
+(IDFA); also Google's advertising cookie and random identifiers created by Google's ads and statistics libraries;</li>
+  <li><b>Device and app information</b> (including language, time zone and, on Android, the code of your mobile operator);</li>
   <li><b>Interactions</b> with the app and the ads (for example app launch, taps, video views);</li>
-  <li><b>Diagnostics</b> about the performance of the app and the SDK.</li>
+  <li><b>Diagnostics</b> about the performance of the app and the SDK; on Android, also the text of errors that occur in the game.</li>
 </ul>
 <p>This data is encrypted in transit. Google processes it under the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; see also
@@ -54,7 +53,7 @@ permission with Google's explanation message followed by Apple's prompt; if you 
 the IDFA. You can change this at any time in Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
 <p><b>Consent (EEA, UK, Switzerland):</b> where the law requires it, the game asks for your consent with Google's
 consent form (User Messaging Platform) before ads are personalized. You can change your choice at any time in the
-game's Settings (AD CHOICES).</p>
+game's Settings (AD CHOICES). Each time the game starts, this tool checks whether a form is needed where you are; for this, Google receives device and app information, your IP address and a random number created by the tool.</p>
 
 <h2>In-app purchases (Google Play / App Store)</h2>
 <p>Purchases are made and paid through Google Play or Apple's App Store. We never see your payment details. The store
@@ -63,16 +62,10 @@ which product was bought and gives a transaction number; the game uses it only t
 this device. Purchase data is handled by Google or Apple under their own privacy policies. "No Ads" is restored by Google
 Play on a new installation with the same Google account; on iPhone, use RESTORE PURCHASES in the Shop.</p>
 <p><b>Royal Club subscription (from version 1.5):</b> weekly, monthly or yearly, sold and renewed by Google Play or the
-App Store. The store tells the game whether the subscription is active and when the current period ends; the game keeps
-only that on this device to give the club benefits. Renewal, cancellation and refunds are managed in your Google Play or
+App Store. The store tells the game whether the subscription is active and when the current period ends; the game keeps this, the plan you chose and the day of your last daily club gift on this device to give the club benefits. Renewal, cancellation and refunds are managed in your Google Play or
 App Store account (subscription settings), not by us.</p>
-<p><b>Purchase-system diagnostics (Unity Technologies):</b> the purchase library the game uses (Unity In-App Purchasing)
-reports technical diagnostics and usage metrics of the purchase system to Unity, which Unity uses to operate and improve
-that service: device and app information (for example device model, operating system, app version), identifiers
-generated by Unity's services for the installation and the project, purchase-system events (for example store connection,
-purchase started, completed or failed; product, price and the store's transaction details), language, country (from the IP address) and error diagnostics. Not your name, account or payment details. This data
-is encrypted in transit and processed by Unity under the <a href="https://unity.com/legal/privacy-policy">Unity Privacy
-Policy</a>; our legal basis where the GDPR applies is our legitimate interest in working purchases.</p>
+<p><b>Unity In-App Purchasing diagnostics (Unity Technologies):</b> technical reports that the purchase library may send to Unity when you start a purchase, and when it is completed or fails: product, price and currency, store transaction ID and receipt, the result of the purchase and any error; device model, operating system version, language, country (from the IP address), storage size and last start-up time; game version and installation time; a session identifier and, on iPhone, Apple's identifier for vendor (IDFV). Not your name, email address or card details. They do not depend on your choice in the consent form or on your age range. The data is encrypted in transit and processed by Unity under the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>; our legal basis where the GDPR applies is our legitimate interest in working purchases.</p>
+<p><b>Google Play Billing (Android):</b> the Google Play Billing library may send Google a technical log about the connection to the store when the game starts, even if you buy nothing and before you answer the consent form. The log contains the time of the event, the game's package name and version, the device's manufacturer, model, system version, build number and time since it was started, language, country, time zone, connection type and the code of your mobile operator; it does not depend on your choices.</p>
 
 <h2>Game statistics (Google Analytics for Firebase)</h2>
 <p>From version 1.4 the game records gameplay statistics so that we can see where players stop and how hard the levels
@@ -80,14 +73,12 @@ are. We use Google Analytics for Firebase (Google) for this. What is recorded: l
 number, won or lost, stars, moves left, how many times you continued, which try it was, how much of the goal was left
 and how many boosters were used; from version 1.5 also a separate level won / level lost event with the level number, try and moves used and left; from version 1.12 the level started event also records which look of the game is selected: Palace or Coral Reef),
 from version 1.11 also how a lost level was continued (coins, the free first one, an ad, or free) with the level number, and which kind of rewarded ad was watched to the end, a castle task completed (room and task number),
-from version 1.7 joining a timed event, reaching an event reward tier and doubling an event reward (event name, tier and whether the doubling came from an ad or the Royal Club), from version 1.8 the free hammer offer shown and taken after losses on a level (level number and number of losses) and a Jeweler's Workshop piece or collection completed (piece or collection number), from version 1.9 a special piece created or set off (its type, how it went off and, for the Butterfly, the kind of target it flew to) and a rare safety-limit event with the level number,
-and the events the library records by itself (for example first open, session start and length, app update, in-app
-purchase). With them Google receives a random identifier of this installation (app instance ID), device model, operating
+from version 1.7 joining a timed event, reaching an event reward tier and doubling an event reward (event name, tier and whether the doubling came from an ad or the Royal Club), from version 1.8 the free hammer offer shown and taken after losses on a level (level number and number of losses) and a Jeweler's Workshop piece or collection completed (piece name or collection number), from version 1.9 a special piece created or set off (its type, how it went off and, for the Butterfly, the kind of target it flew to), a rare safety-limit event with the level number, from version 1.10 the season's jewel completed in the Workshop (its name),
+and the events the library records by itself (for example first open, session start and length, app update, in-app purchase and, on Android, which store link or ad the installation came from). With them Google receives a random identifier of this installation (app instance ID), device model, operating
 system and app version, language and the country derived from your IP address (the IP address is not stored). Not your
 name, e-mail, contacts, precise location or payment details.</p>
-<p><b>Off until allowed:</b> statistics are switched off every time the game starts. They are switched on only if no
-consent is required where you live, or, where the GDPR applies, after you allowed storage on your device, measuring
-content performance and statistics in the consent message. You can change this at any time in Settings &gt; Privacy
+<p><b>Off until allowed:</b> statistics are off when you first install the game. They are switched on only if no consent is required where you live, or, where the GDPR applies, after you allowed storage on your device, measuring
+content performance and statistics in the consent message. The game remembers this the next time it starts. You can change this at any time in Settings &gt; AD CHOICES
 (where it is shown) or by resetting the consent in your device settings; without consent no statistics are sent.
 <b>Advertising ID:</b> on Android the statistics never read the advertising ID. On iOS the library can read the
 advertising identifier only if you allowed tracking in Apple's prompt.</p>
@@ -106,20 +97,17 @@ to identify you. Without a connection the game uses its built-in event calendar.
 <h2>Cloud save (optional, from version 1.7)</h2>
 <p>You can keep a copy of your game progress in your own Google Play Games account (Android) or iCloud account
 (iPhone). It is off unless you turn it on: the game asks once, and you can switch it on or off at any time in Settings.
-The copy contains only game progress (levels, stars, scores, coins, boosters, castle, quest and event progress). It
-contains no name, e-mail, advertising ID, purchases or subscription status; purchases are always restored from the
-store. The copy is stored by Google or Apple under their own privacy terms
+The copy contains your game progress (levels, stars, scores, coins, boosters, castle, quest and event progress) and the store's transaction numbers of your purchases; from version 1.12 also the coins and boosters each purchase gave, so that a purchase is neither lost nor added twice. It contains no name, e-mail, advertising ID, age range, payment details or subscription status; "No Ads" and the Royal Club are always restored from the store. The copy is stored by Google or Apple under their own privacy terms
 (<a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>);
 we have no server and cannot see it. Turning cloud save off stops new uploads; you can delete the stored copy in your
 Google Play Games or iCloud settings.</p>
 <p>On Android, from version 1.12 the game connects to Google Play Games Services only when you turn cloud save on or tap 'Restore your progress'. After that it signs you in when the game starts, for as long as cloud save is on. In versions up to 1.11, Google Play Games Services tries to sign you in every time the game starts, also while cloud save is off. When you are signed in, Google processes your player ID, your gamer name, and device and app information. The game uses this sign-in only for cloud save; we do not read, store or share your player ID or gamer name. No copy of your progress is uploaded unless you turn cloud save on.</p>
 
 <h2>Age range (from version 1.5)</h2>
-<p>On Android, when the game starts it asks Google Play for your age range (Play Age Signals; for example under 13, 13-15, 16-17 or 18+)
-where Google Play provides it. If the range is below 18, the game shows no ads at all (the ad SDK is not started), records no game
+<p>On Android, in the United States and Brazil, where the law asks for it, the game asks Google Play for your age range when it starts (Play Age Signals; for example under 13, 13-15, 16-17 or 18+). To decide this, it checks the country of your SIM card, network or phone region; if it cannot read a country, it asks as well. The game does not store or send what it reads for this decision. If the range is below 18, the game shows no ads at all (the ad SDK is not started), records no game
 statistics, and the lose-continue (+3 moves) is given without an ad. The age range is used only for this, is kept only in the device's
 memory while the game runs, and is never saved, sent to us, to analytics, to logs or to an ad network. If no range is available the
-game works as described above. On iPhone the same will apply with Apple's Declared Age Range in a later update.</p>
+game works as described above. If the answer arrives late, the game stops what has already started. On iPhone the same will apply with Apple's Declared Age Range in a later update.</p>
 
 <h2>Feedback</h2>
 <p>From version 1.5, Settings &gt; Feedback opens your own e-mail app with a draft to our address. The draft contains the
@@ -143,6 +131,7 @@ review. The game does not learn whether you rated.</p>
   <li><b>Billing</b> - Google Play in-app purchases.</li>
   <li><b>Notifications</b> - optional local reminders (daily reward, a reminder after a few days away); the game asks first.</li>
   <li><b>Tracking (iPhone)</b> - Apple's App Tracking Transparency prompt, see Advertising.</li>
+  <li><b>Install referrer (Android)</b> - lets Google's statistics library learn which store link or ad the installation came from.</li>
   <li><b>Vibration</b> - short haptic feedback during play (can be turned off in the game's settings).</li>
   <li><b>Wake lock / foreground service</b> - added by Google's libraries for their background tasks.</li>
 </ul>
@@ -153,8 +142,7 @@ its content rating is 4+, but it is not designed for children and is not in the 
 collect personal data from children under 13.</p>
 
 <h2>Your rights</h2>
-<p>We do not keep personal data on our own servers, so there is nothing we hold about you to view, correct or delete;
-your progress can be deleted on your device as described above. For data processed by Unity, see the Unity Privacy Policy linked above. Game statistics can be switched off as described above. For data processed by Google, you can use Google's
+<p>We have no servers of our own. What can reach us is your feedback email and the game statistics Google keeps for us; you can ask us about them as described below. Your progress can be deleted on your device as described above. For data processed by Unity, see the Unity Privacy Policy linked above. Game statistics can be switched off as described above. For data processed by Google, you can use Google's
 tools (<a href="https://myaccount.google.com/">Google Account</a>, the ad settings on your device). Under the GDPR and
 the Turkish Personal Data Protection Law (KVKK, Law No. 6698, Article 11) you may contact us with any request or
 question at the address below; we will answer within 30 days.</p>
@@ -177,40 +165,38 @@ sound effects by Kenney (kenney.nl) and music by RandomMind (opengameart.org), b
 <ul>
 <li><b>Your consent</b> (Art. 6(1)(a)): storing and reading information on your device for ads, personalised ads, game statistics. Where this consent is required, the game asks for it before these start, and you can withdraw it at any time in the game's settings; this does not affect earlier processing.</li>
 <li><b>Providing what you ask for</b> (Art. 6(1)(b)): purchases and subscriptions; cloud save when you turn it on; downloading new levels and the event calendar.</li>
-<li><b>Our legitimate interests</b> (Art. 6(1)(f)): ads that are not personalised, including measuring them and preventing abuse, to fund the free game; running the purchase system and fixing its errors; automatic sign-in to Google Play Games on Android; answering your feedback. You can object to this at any time by writing to us.</li>
+<li><b>Our legitimate interests</b> (Art. 6(1)(f)): ads that are not personalised, including measuring them and preventing abuse, to fund the free game; running the purchase system and fixing its errors; automatic sign-in to Google Play Games on Android (versions up to 1.11; later versions only while cloud save is on); answering your feedback. You can object to this at any time by writing to us.</li>
 </ul>
 <p><b>Who receives data and where:</b> Google (ads, statistics, Play Games, email); Unity (purchase system); Apple (on iPhone); GitHub (hosting of our website). We are based in Türkiye, and these companies process data in the United States and other countries. Google and Unity describe the safeguards for transfers from the EEA, the UK and Switzerland (such as the European Commission's standard contractual clauses) in their privacy policies linked above.</p>
 <p><b>How long data is kept:</b> Google keeps game statistics for 2 months for records linked to the installation. Ad and purchase system data is kept by Google and Unity under their own policies. Feedback is deleted once the matter is closed.</p>
-<p><b>Your rights:</b> depending on where you live, you can ask us for access to your data, a copy of it, its correction or deletion, or a restriction of its use; you can object to its use and withdraw your consent. Write to mbsnovastudio@gmail.com; we reply within one month. Because the game has no account, we may ask for details that help us find your data. You can also complain to the data protection authority where you live (in the UK, the Information Commissioner's Office). You do not need to give us any information to play; some technical data is processed automatically when the game runs. Refusing consent does not limit the game.</p>
+<p><b>Your rights:</b> depending on where you live, you can ask us for access to your data, a copy of it, its correction or deletion, or a restriction of its use; you can object to its use and withdraw your consent. Write to mbsnovastudio@gmail.com; we reply within 30 days. Because the game has no account, we may ask for details that help us find your data. You can also complain to the data protection authority where you live (in the UK, the Information Commissioner's Office). You do not need to give us any information to play; some technical data is processed automatically when the game runs. Refusing consent does not limit the game.</p>
 <p><b>United States:</b> we do not sell your personal information for money. Google may use ad data for personalised advertising, which some state laws call "sharing" or "targeted advertising". On Android, you can delete your advertising ID in your device settings; on iPhone, you can turn off tracking for the game in your device settings. The game does not respond to browser "Do Not Track" signals, because it does not run in a browser. Google may collect information about your activity over time and across other apps and services.</p>
 
 <hr>
 
 <h1 id="tr">Jewelia - Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-<p class="muted">Geliştirici: MBS Nova Studio &middot; Uygulama: Jewelia (com.mbsgames.jewelia) &middot; Yürürlük: 27.12.2026</p>
+<p class="muted">Geliştirici: MBS Nova Studio &middot; Uygulama: Jewelia (com.mbsgames.jewelia) &middot; Yürürlük: 02.01.2027</p>
 
 <h2>Özet</h2>
 <p>Jewelia ücretsiz bir bulmaca oyunudur. Reklam gösterir (Google AdMob) ve isteğe bağlı uygulama içi satın alma sunar
-(Google Play ya da App Store). Oyunun hesabı yoktur; ilerlemeniz cihazınızda kalır (1.7 sürümünden itibaren, yalnızca siz açarsanız, bir kopyasını kendi Google Play Games ya da iCloud hesabınızda da tutabilirsiniz). 1.4 sürümünden itibaren oyun, yalnızca onay gerekmeyen yerlerde ya da onay verdiyseniz Google Analytics for Firebase ile anonim oynanış istatistikleri kaydeder. Reklam hizmeti,
-aşağıda açıklandığı gibi reklamları göstermek ve ölçmek için bazı cihaz verilerini toplar; satın alma kütüphanesi de satın alma
+(Google Play ya da App Store). Oyunun hesabı yoktur; ilerlemeniz cihazınızda kalır (1.7 sürümünden itibaren, yalnızca siz açarsanız, bir kopyasını kendi Google Play Games ya da iCloud hesabınızda da tutabilirsiniz). 1.4 sürümünden itibaren oyun, yalnızca onay gerekmeyen yerlerde ya da onay verdiyseniz Google Analytics for Firebase ile oynanış istatistikleri kaydeder. Reklam hizmeti,
+aşağıda açıklandığı gibi reklamları göstermek ve ölçmek için bazı cihaz verilerini toplar; satın alma kitaplığı da satın alma
 sistemine ilişkin tanılama bilgilerini Unity'ye gönderir.</p>
 
 <h2>Cihazınızda saklanan veriler</h2>
-<p>İlerlemeniz (açılan seviyeler, yıldızlar, skorlar, altın, güçlendiriciler, canlar (1.11 öncesi sürümlerde), günlük ödül durumu, ses / müzik /
-titreşim ayarları, görülen öğreticiler, "Reklamsız" ya da bir paket alınıp alınmadığı, Royal Club aboneliğinin etkin olup olmadığı ve ne zamana kadar sürdüğü ve bir satın almanın iki kez
-sayılmaması için satın alma işlem numaraları; 1.7 sürümünden itibaren ayrıca süreli etkinliklerdeki ilerlemeniz: Taç Yarışı puanı ve ödül basamakları, Hafta Sonu Serisi günleri ve o gün kaç ödül ikiye katlama kullandığınız; 1.8 sürümünden itibaren ayrıca Kuyumcu Atölyesi taşlarınız ve yaptığınız takılar ile ücretsiz çekiç teklifi için bir bölümde üst üste kaç kez kaybettiğiniz; 1.12 sürümünden itibaren ayrıca oyunun seçilen görünümü) yalnızca uygulamanın cihazınızdaki özel alanında saklanır; bize gelmez.
-Cihaz ayarlarından uygulama verilerini temizleyerek ya da uygulamayı kaldırarak silebilirsiniz.</p>
+<p>İlerlemeniz (açılan bölümler, yıldızlar, skorlar, altın, güçlendiriciler, canlar (1.11 öncesi sürümlerde), günlük ödül, kale, görev ve başarım durumu, ses, müzik, titreşim, dil, bildirim ve bulut kaydı ayarları, görülen öğreticiler, "Reklamsız" ya da bir paket alınıp alınmadığı, Royal Club aboneliğinin etkin olup olmadığı ve ne zamana kadar sürdüğü ve bir satın almanın iki kez
+sayılmaması için satın alma işlem numaraları; 1.7 sürümünden itibaren ayrıca süreli etkinliklerdeki ilerlemeniz: Taç Yarışı puanı ve ödül basamakları, Hafta Sonu Serisi günleri ve o gün kaç ödül ikiye katlama kullandığınız; 1.8 sürümünden itibaren ayrıca Kuyumcu Atölyesi taşlarınız ve yaptığınız takılar ile ücretsiz çekiç teklifi için bir bölümde üst üste kaç kez kaybettiğiniz; 1.10 sürümünden itibaren ayrıca sezon ilerlemeniz; 1.12 sürümünden itibaren ayrıca oyunun seçilen görünümü) uygulamanın cihazınızdaki özel alanında saklanır; bize gelmez. Cihaz yedeğiniz açıksa Google ya da Apple bir kopyasını kendi yedeğinizde tutabilir; bu kopya siz silene kadar kalır. Cihazınızdaki verileri, cihaz ayarlarından uygulama verilerini temizleyerek ya da uygulamayı kaldırarak silebilirsiniz.</p>
 
 <h2>Reklamlar (Google AdMob)</h2>
 <p>Oyun, Google Mobile Ads SDK ile reklam gösterir: izlemeyi sizin seçtiğiniz ödüllü reklamlar (ör. +3 hamle) ve
-20. seviyeden sonra seviye aralarında zaman zaman tam ekran reklamlar. Bu reklamları sunmak, ölçmek ve kötüye kullanımı
+25. bölümden itibaren (1.10 öncesi sürümlerde 20. bölümden itibaren) bölüm aralarında zaman zaman tam ekran reklamlar. Reklamlar önceden yüklenir; bu yüzden aşağıdaki veriler, hiç reklam izlemeseniz, "Reklamsız"ı ya da Royal Club'ı almış olsanız bile oyun açıkken gönderilir. Bu reklamları sunmak, ölçmek ve kötüye kullanımı
 önlemek için Google'ın SDK'sı şu verileri toplar ve Google ile paylaşır:</p>
 <ul>
   <li><b>IP adresi</b> (cihazın genel, kesin olmayan konumunu tahmin etmek için kullanılabilir);</li>
-  <li><b>Cihaz tanımlayıcıları</b>: Android'de reklam kimliği ve uygulama grubu kimliği; iPhone'da satıcı kimliği ve,
-  yalnızca Apple'ın Uygulama İzleme Şeffaflığı penceresinde izin verirseniz, reklam kimliği (IDFA);</li>
+  <li><b>Cihaz tanımlayıcıları</b>: Android'de reklam kimliği ve uygulama grubu kimliği; iPhone'da Apple'ın geliştiriciye özel cihaz kimliği (IDFV) ve yalnızca Apple'ın Uygulama İzleme Şeffaflığı penceresinde izin verirseniz reklam tanımlayıcısı (IDFA); ayrıca Google'ın reklam çerezi, reklam ve istatistik araçlarının ürettiği rastgele kimlikler;</li>
+  <li><b>Cihaz ve uygulama bilgisi</b> (dil, saat dilimi ve Android'de mobil operatörünüzün kodu dahil);</li>
   <li>Uygulama ve reklamlarla <b>etkileşimler</b> (ör. uygulamanın açılması, dokunmalar, video izlemeleri);</li>
-  <li>Uygulamanın ve SDK'nın performansına ilişkin <b>tanılama bilgileri</b>.</li>
+  <li>Uygulamanın ve SDK'nın performansına ilişkin <b>tanılama bilgileri</b>; Android'de ayrıca oyunda oluşan hataların metni.</li>
 </ul>
 <p>Veriler aktarım sırasında şifrelenir ve Google tarafından <a href="https://policies.google.com/privacy?hl=tr">Google
 Gizlilik Politikası</a> kapsamında işlenir. Reklam kimliğinizi sıfırlayabilir, silebilir ya da kişiselleştirilmiş
@@ -218,24 +204,19 @@ reklamlardan cihazınızın Android ayarlarından çıkabilirsiniz. iPhone'da oy
 mesajı ve ardından Apple'ın penceresiyle ister; izin vermezseniz reklamlar IDFA ile kişiselleştirilmez. Tercihinizi
 Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme bölümünden istediğiniz zaman değiştirebilirsiniz.</p>
 <p><b>Onay (AEA, Birleşik Krallık, İsviçre):</b> yasanın gerektirdiği yerlerde oyun, reklamlar kişiselleştirilmeden önce
-Google'ın onay formuyla izninizi ister; tercihinizi oyunun Ayarlar bölümünden (REKLAM TERCİHLERİ) değiştirebilirsiniz.</p>
+Google'ın onay formuyla izninizi ister; tercihinizi oyunun Ayarlar bölümünden (REKLAM TERCİHLERİ) değiştirebilirsiniz. Bu araç, oyun her açıldığında bulunduğunuz yerde formun gerekip gerekmediğine bakar; bunun için Google'a cihaz ve uygulama bilgisi, IP adresiniz ve aracın ürettiği rastgele bir numara gider.</p>
 
 <h2>Uygulama içi satın alma (Google Play / App Store)</h2>
 <p>Satın almalar Google Play ya da Apple App Store üzerinden yapılır ve ödenir; ödeme bilgilerinizi hiçbir zaman görmeyiz.
 Mağaza oyuna
 hangi ürünün alındığını ve bir işlem numarasını bildirir; oyun bunu yalnızca ürünü bu cihazdaki ilerlemenize eklemek için
-kullanır. iPhone'da "Reklamsız", Mağaza'daki ALIMLARI GERİ YÜKLE ile geri yüklenir.</p>
+kullanır. "Reklamsız", Android'de aynı Google hesabıyla yeni kurulumda kendiliğinden geri gelir; iPhone'da Mağaza'daki ALIMLARI GERİ YÜKLE ile geri yüklenir.</p>
 <p><b>Royal Club aboneliği (1.5 sürümünden itibaren):</b> haftalık, aylık ya da yıllık; Google Play ya da App Store
 tarafından satılır ve yenilenir. Mağaza oyuna aboneliğin etkin olup olmadığını ve geçerli dönemin ne zaman bittiğini
-bildirir; oyun kulüp avantajlarını vermek için yalnızca bunu bu cihazda tutar. Yenileme, iptal ve iade bizim tarafımızdan
+bildirir; oyun kulüp avantajlarını vermek için bunu, seçtiğiniz planı ve son günlük kulüp hediyenizin gününü bu cihazda tutar. Yenileme, iptal ve iade bizim tarafımızdan
 değil, Google Play ya da App Store hesabınızdaki abonelik ayarlarından yönetilir.</p>
-<p><b>Satın alma sistemi tanılaması (Unity Technologies):</b> oyunun kullandığı satın alma kütüphanesi (Unity In-App
-Purchasing), satın alma sisteminin teknik tanılama ve kullanım ölçümlerini Unity'ye gönderir; Unity bunları bu hizmeti
-çalıştırmak ve geliştirmek için kullanır: cihaz ve uygulama bilgileri (ör. cihaz modeli, işletim sistemi, uygulama sürümü),
-Unity hizmetlerinin kurulum ve proje için ürettiği tanımlayıcılar, satın alma olayları (ör. mağaza bağlantısı, satın almanın
-başlaması, tamamlanması ya da başarısız olması; ürün, fiyat ve mağazanın işlem bilgisi), dil, ülke (IP adresinden) ve hata tanılaması. Adınız, hesabınız ya da ödeme bilgileriniz
-gönderilmez. Veriler aktarım sırasında şifrelenir ve Unity tarafından <a href="https://unity.com/legal/privacy-policy">Unity
-Gizlilik Politikası</a> kapsamında işlenir.</p>
+<p><b>Unity In-App Purchasing tanılamaları (Unity Technologies):</b> bir satın almayı başlattığınızda ve satın alma tamamlandığında ya da başarısız olduğunda satın alma kitaplığı Unity'ye teknik rapor gönderebilir: ürün, fiyat ve para birimi, mağaza işlem numarası ve makbuzu, satın almanın sonucu ve varsa hata; cihaz modeli, işletim sistemi sürümü, dil, ülke (IP adresinden), depolama alanı boyutu ve cihazın son açılış zamanı; oyun sürümü ve kurulum zamanı; oturum kimliği ve iPhone'da Apple'ın geliştiriciye özel cihaz kimliği (IDFV). Adınız, e-posta adresiniz ya da kart bilgileriniz gönderilmez. Bu raporlar izin formundaki seçiminize ve yaş aralığınıza bağlı değildir. Veriler aktarım sırasında şifrelenir ve Unity tarafından <a href="https://unity.com/legal/privacy-policy">Unity Gizlilik Politikası</a> kapsamında işlenir.</p>
+<p><b>Google Play satın alma kitaplığı (Android):</b> Google Play satın alma kitaplığı, oyun açılırken, siz bir şey satın almasanız ve izin formunu yanıtlamadan önce de mağaza bağlantısına ilişkin bir teknik günlüğü Google'a gönderebilir. Bu günlükte kaydın zamanı, oyunun paket adı ve sürümü, cihazın üreticisi, modeli, sistem sürümü, yapı numarası ve ne kadar süredir açık olduğu, dil, ülke, saat dilimi, bağlantı türü ve mobil operatörünüzün kodu bulunur; seçimlerinize bağlı değildir.</p>
 
 <h2>Oyun istatistikleri (Google Analytics for Firebase)</h2>
 <p>1.4 sürümünden itibaren oyun, oyuncuların nerede bıraktığını ve bölümlerin ne kadar zor olduğunu görebilmemiz için
@@ -243,16 +224,16 @@ oynanış istatistikleri kaydeder. Bunun için Google Analytics for Firebase (Go
 başlaması ve bitmesi (bölüm numarası, kazanıldı ya da kaybedildi, yıldız, kalan hamle, kaç kez devam edildiği, kaçıncı deneme olduğu,
 hedefin ne kadarının kaldığı ve kaç güçlendirici kullanıldığı; 1.5 sürümünden itibaren ayrıca bölüm numarası, deneme, kullanılan ve kalan hamleyle ayrı bir bölüm kazanıldı / kaybedildi olayı; 1.12 sürümünden itibaren bölüm başlangıcında oyunun hangi görünümünün seçili olduğu da: Saray ya da Mercan Resifi),
 1.11 sürümünden itibaren ayrıca kaybedilen bölüme nasıl devam edildiği (altın, ücretsiz ilk hak, reklam ya da ücretsiz) bölüm numarasıyla ve hangi tür ödüllü reklamın sonuna kadar izlendiği, bir kale
-görevinin tamamlanması (oda ve görev numarası), 1.7 sürümünden itibaren bir süreli etkinliğe katılma, etkinlik ödül basamağına ulaşma ve etkinlik ödülünü ikiye katlama (etkinlik adı, basamak ve katlamanın reklamla mı Royal Club ile mi yapıldığı), 1.8 sürümünden itibaren bir bölümdeki kayıplardan sonra ücretsiz çekiç teklifinin gösterilmesi ve alınması (bölüm numarası ve kayıp sayısı) ile Kuyumcu Atölyesi'nde bir takının ya da setin tamamlanması (takı ya da set numarası), 1.9 sürümünden itibaren bir özel taşın oluşması ya da patlatılması (türü, nasıl patladığı ve Kelebek için uçtuğu hedefin türü) ile seyrek görülen bir güvenlik sınırı olayı (bölüm numarası) ve kütüphanenin kendiliğinden kaydettiği olaylar (ör. ilk açılış, oturum
-başlangıcı ve süresi, uygulama güncellemesi, uygulama içi satın alma). Bunlarla birlikte Google'a bu kurulumun rastgele
+görevinin tamamlanması (oda ve görev numarası), 1.7 sürümünden itibaren bir süreli etkinliğe katılma, etkinlik ödül basamağına ulaşma ve etkinlik ödülünü ikiye katlama (etkinlik adı, basamak ve katlamanın reklamla mı Royal Club ile mi yapıldığı), 1.8 sürümünden itibaren bir bölümdeki kayıplardan sonra ücretsiz çekiç teklifinin gösterilmesi ve alınması (bölüm numarası ve kayıp sayısı) ile Kuyumcu Atölyesi'nde bir takının ya da setin tamamlanması (takının adı ya da setin numarası), 1.9 sürümünden itibaren bir özel taşın oluşması ya da patlatılması (türü, nasıl patladığı ve Kelebek için uçtuğu hedefin türü) ile seyrek görülen bir güvenlik sınırı olayı (bölüm numarası), 1.10 sürümünden itibaren Kuyumcu Atölyesi'nde sezon takısının tamamlanması (takının adı) ve kitaplığın kendiliğinden kaydettiği olaylar (ör. ilk açılış, oturum
+başlangıcı ve süresi, uygulama güncellemesi, uygulama içi satın alma ve Android'de kurulumun hangi mağaza bağlantısından ya da reklamdan geldiği). Bunlarla birlikte Google'a bu kurulumun rastgele
 bir tanımlayıcısı (uygulama örneği kimliği), cihaz modeli, işletim sistemi ve uygulama sürümü, dil ve IP adresinizden
 türetilen ülke bilgisi ulaşır (IP adresi saklanmaz). Adınız, e-postanız, kişileriniz, kesin konumunuz ya da ödeme
 bilgileriniz gönderilmez.</p>
-<p><b>İzin verilene kadar kapalı:</b> istatistikler oyun her açıldığında kapalı başlar. Yalnızca bulunduğunuz yerde onay
+<p><b>İzin verilene kadar kapalı:</b> istatistikler oyun ilk kurulduğunda kapalıdır. Yalnızca bulunduğunuz yerde onay
 gerekmiyorsa ya da (GDPR'ın geçerli olduğu yerlerde) onay mesajında cihazda saklama, içerik performansını ölçme ve
-istatistik amaçlarına izin verdiyseniz açılır. Seçiminizi istediğiniz zaman Ayarlar &gt; Gizlilik (gösterildiği
+istatistik amaçlarına izin verdiyseniz açılır. Oyun bunu sonraki açılışlarda hatırlar. Seçiminizi istediğiniz zaman Ayarlar &gt; REKLAM TERCİHLERİ (gösterildiği
 bölgelerde) üzerinden değiştirebilirsiniz; onay yoksa istatistik gönderilmez. <b>Reklam kimliği:</b> Android'de
-istatistikler reklam kimliğini hiçbir zaman okumaz. iOS'ta kütüphane reklam tanımlayıcısını yalnızca Apple'ın izleme
+istatistikler reklam kimliğini hiçbir zaman okumaz. iOS'ta kitaplık reklam tanımlayıcısını yalnızca Apple'ın izleme
 penceresinde izin verdiyseniz okuyabilir.</p>
 <p>Google bu verileri bizim adımıza <a href="https://firebase.google.com/support/privacy">Firebase gizlilik
 koşulları</a> ve <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> kapsamında işler; veriler
@@ -268,19 +249,16 @@ görür. Bunu sizi tanımak için kullanmayız. Bağlantı yoksa oyun kendi içi
 <h2>Bulut kaydı (isteğe bağlı, 1.7 sürümünden itibaren)</h2>
 <p>Oyun ilerlemenizin bir kopyasını kendi Google Play Games hesabınızda (Android) ya da iCloud hesabınızda (iPhone)
 tutabilirsiniz. Siz açmadıkça kapalıdır: oyun bir kez sorar, Ayarlar'dan istediğiniz zaman açıp kapatabilirsiniz.
-Kopya yalnızca oyun ilerlemesini içerir (bölümler, yıldızlar, skorlar, altın, güçlendiriciler, kale, görev ve etkinlik
-ilerlemesi). Adınız, e-postanız, reklam kimliğiniz, satın almalarınız ya da abonelik durumunuz kopyaya girmez; satın
-almalar her zaman mağazadan geri yüklenir. Kopya Google ya da Apple tarafından kendi gizlilik koşullarıyla saklanır;
+Kopyada oyun ilerlemeniz (bölümler, yıldızlar, skorlar, altın, güçlendiriciler, kale, görev ve etkinlik ilerlemesi) ve satın almalarınızın mağaza işlem numaraları bulunur; 1.12 sürümünden itibaren her satın almanın verdiği altın ve güçlendiriciler de yazılır. Böylece bir satın alma ne kaybolur ne de iki kez eklenir. Adınız, e-postanız, reklam kimliğiniz, yaş aralığınız, ödeme bilgileriniz ya da abonelik durumunuz kopyaya girmez; "Reklamsız" ve Royal Club her zaman mağazadan geri yüklenir. Kopya Google ya da Apple tarafından kendi gizlilik koşullarıyla saklanır;
 bizim sunucumuz yoktur ve kopyayı göremeyiz. Bulut kaydını kapatmak yeni yüklemeleri durdurur; saklanan kopyayı Google
 Play Games ya da iCloud ayarlarınızdan silebilirsiniz.</p>
 <p>Android'de 1.12 sürümünden itibaren oyun, Google Play Games Hizmetleri'ne yalnızca bulut kaydını açtığınızda ya da 'İlerlemeni geri yükle' yazısına dokunduğunuzda bağlanır. Bundan sonra bulut kaydı açık kaldığı sürece oyun açılırken oturum açar. 1.11'e kadar olan sürümlerde Google Play Games Hizmetleri, bulut kaydı kapalıyken de her açılışta oturum açmayı dener. Oturum açıldığında Google oyuncu kimliğinizi, oyuncu adınızı, cihaz ve uygulama bilgilerini işler. Oyun bu oturumu yalnızca bulut kaydı için kullanır; oyuncu kimliğinizi ya da adınızı okumayız, saklamayız, paylaşmayız. Bulut kaydını açmadığınız sürece ilerlemenizin kopyası yüklenmez.</p>
 
 <h2>Yaş aralığı (1.5 sürümünden itibaren)</h2>
-<p>Android'de oyun açılırken, Google Play sağlıyorsa yaş aralığınızı Google Play'den ister (Play Age Signals; ör. 13 altı, 13-15, 16-17
-ya da 18+). Aralık 18'in altındaysa oyun hiç reklam göstermez (reklam SDK'sı başlatılmaz), oyun istatistiği kaydetmez ve kaybedince
+<p>Android'de oyun, yasanın bunu istediği ABD'de ve Brezilya'da açılırken yaş aralığınızı Google Play'den ister (Play Age Signals; ör. 13 altı, 13-15, 16-17 ya da 18+). Hangi ülkede olduğunuzu SIM kartınızın, şebekenizin ya da telefonunuzun bölge ayarının ülkesine bakarak anlar; ülke okunamazsa da sorar. Oyun bu karar için okuduğu bilgiyi saklamaz ve göndermez. Aralık 18'in altındaysa oyun hiç reklam göstermez (reklam SDK'sı başlatılmaz), oyun istatistiği kaydetmez ve kaybedince
 +3 hamle reklamsız verilir. Yaş aralığı yalnızca bunun için kullanılır, yalnızca oyun açıkken cihazın belleğinde tutulur; hiçbir zaman
 kaydedilmez, bize, istatistik hizmetine, günlüklere ya da bir reklam ağına gönderilmez. Aralık yoksa oyun yukarıda anlatıldığı gibi
-çalışır. iPhone'da aynısı ileriki bir güncellemede Apple'ın Declared Age Range özelliğiyle uygulanacaktır.</p>
+çalışır. Yanıt gecikirse oyun, o ana kadar başlamış olanları durdurur. iPhone'da aynısı ileriki bir güncellemede Apple'ın Declared Age Range özelliğiyle uygulanacaktır.</p>
 
 <h2>Geri bildirim</h2>
 <p>1.5 sürümünden itibaren Ayarlar &gt; Geri bildirim, kendi e-posta uygulamanızı adresimize hazırlanmış bir taslakla
@@ -303,17 +281,18 @@ olarak görünür. Oyun, puan verip vermediğinizi öğrenmez.</p>
 <p><b>Hangi veri, neden işlenir ve nereye gider?</b> Veriler, siz oyunu kullanırken oyundaki yazılım kitleri aracılığıyla otomatik olarak, geri bildirimde ise sizin göndermenizle elektronik ortamda toplanır.</p>
 <div style="overflow-x:auto"><table>
 <tr><th>Amaç</th><th>Veri</th><th>Aktarıldığı yer</th></tr>
-<tr><td>Ücretsiz oyunu finanse eden, ilgi alanlarınıza göre seçilebilen reklamları göstermek, ölçmek ve kötüye kullanımı önlemek</td><td>IP adresi (yaklaşık konum); Android'de reklam kimliği ve uygulama grubu kimliği; iPhone'da satıcı kimliği ve yalnız Apple'ın takip sorusunda izin verirseniz reklam tanımlayıcısı (IDFA); cihaz ve uygulama bilgisi, reklam etkileşimleri, tanılama bilgisi</td><td>Google (AdMob)</td></tr>
-<tr><td>Bulunduğunuz yerde Google izin formunun gerekip gerekmediğini belirlemek ve seçiminizi saklamak</td><td>Cihaz ve uygulama bilgisi, IP adresi, izin seçiminiz</td><td>Google (User Messaging Platform)</td></tr>
-<tr><td>Oyun istatistikleri: oyunun zorluğunu ayarlamak</td><td>Rastgele uygulama örneği kimliği, oyun olayları, cihaz ve uygulama bilgisi, IP adresinden çıkarılan yaklaşık konum; satın alma olayları (ürün; Google fiyatı ve para birimini de kaydedebilir); iPhone'da takibe izin verdiyseniz reklam tanımlayıcısı</td><td>Google (Firebase)</td></tr>
+<tr><td>Ücretsiz oyunu finanse eden, ilgi alanlarınıza göre seçilebilen reklamları göstermek, ölçmek ve kötüye kullanımı önlemek</td><td>IP adresi (yaklaşık konum); Android'de reklam kimliği ve uygulama grubu kimliği; iPhone'da Apple'ın geliştiriciye özel cihaz kimliği (IDFV) ve yalnız Apple'ın takip sorusunda izin verirseniz reklam tanımlayıcısı (IDFA); Google'ın reklam çerezi, reklam ve istatistik araçlarının ürettiği rastgele kimlikler; cihaz ve uygulama bilgisi (dil, saat dilimi ve Android'de mobil operatörünüzün kodu dahil), reklam etkileşimleri, tanılama bilgisi (Android'de oyunda oluşan hataların metni dahil); reklam önceden yüklendiği için bunlar, hiç reklam izlemeseniz ya da Royal Club aboneliğiniz olsa bile oyun açıkken gönderilir</td><td>Google (AdMob)</td></tr>
+<tr><td>Bulunduğunuz yerde Google izin formunun gerekip gerekmediğini belirlemek ve seçiminizi saklamak</td><td>Cihaz ve uygulama bilgisi, IP adresi, Google'ın izin aracının rastgele numarası, izin seçiminiz</td><td>Google (User Messaging Platform)</td></tr>
+<tr><td>Oyun istatistikleri: oyunun zorluğunu ayarlamak</td><td>Rastgele uygulama örneği kimliği, oyun olayları, cihaz ve uygulama bilgisi, IP adresinden çıkarılan yaklaşık konum; Android'de kurulumun hangi mağaza bağlantısından ya da reklamdan geldiği; satın alma olayları (ürün; Google fiyatı ve para birimini de kaydedebilir); iPhone'da takibe izin verdiyseniz reklam tanımlayıcısı</td><td>Google (Firebase)</td></tr>
 <tr><td>Satın almaları ve Royal Club aboneliğini vermek</td><td>Satın alma ve abonelik durumu, işlem numarası (ödeme bilgilerinizi görmeyiz)</td><td>Google Play ya da Apple App Store</td></tr>
-<tr><td>Satın alma sistemini çalıştırmak ve hatalarını düzeltmek (satın alma sırasında)</td><td>Ürün, fiyat ve mağazanın işlem bilgisi; cihaz ve uygulama bilgisi, dil, ülke; kurulum ve oturum kimlikleri; hatalar (adınız ve kart bilginiz değil)</td><td>Unity Technologies</td></tr>
-<tr><td>Bulut kaydı (yalnız siz açarsanız)</td><td>Oyun ilerlemeniz; Android'de Play Games oyuncu kimliği ve adı; iPhone'da iCloud hesabınız</td><td>Google Play Games ya da Apple</td></tr>
+<tr><td>Android'de Google Play'in satın alma aracının düzgün çalışması</td><td>Mağaza bağlantısıyla ilgili teknik kayıtlar: kaydın zamanı; oyunun paket adı ve sürümü; cihazın üreticisi, modeli, sistem sürümü, yapı numarası ve ne kadar süredir açık olduğu; dil, ülke, saat dilimi, bağlantı türü ve mobil operatörünüzün kodu; satın alma yapmasanız da gönderilebilir</td><td>Google Play</td></tr>
+<tr><td>Satın alma sistemini çalıştırmak ve hatalarını düzeltmek (satın alma sırasında)</td><td>Ürün, fiyat ve mağazanın işlem bilgisi; cihaz ve uygulama bilgisi, dil, ülke; kurulum ve oturum kimlikleri; hatalar; satın alma makbuzu, depolama alanı boyutu, cihazın son açılış zamanı; iPhone'da Apple'ın geliştiriciye özel cihaz kimliği (IDFV) (adınız ve kart bilginiz değil)</td><td>Unity Technologies</td></tr>
+<tr><td>Bulut kaydı (yalnız siz açarsanız)</td><td>Oyun ilerlemeniz, satın almalarınızın mağaza işlem numaraları ve bunların verdiği altın ile güçlendiriciler; Android'de Play Games oyuncu kimliği ve adı; iPhone'da iCloud hesabınız</td><td>Google Play Games ya da Apple</td></tr>
 <tr><td>Android'de oyun açılırken Google Play Games'e kendiliğinden giriş (1.11 ve önceki sürümler; sonrakilerde yalnız bulut kaydı açıksa)</td><td>Play Games oyuncu kimliği ve adı, cihaz ve uygulama bilgisi (Google Play Games kullanıyorsanız)</td><td>Google Play Games</td></tr>
 <tr><td>Yeni bölüm paketlerini ve etkinlik takvimini indirmek</td><td>IP adresi, istenen dosya</td><td>GitHub (web sitemizi barındırır)</td></tr>
 <tr><td>Geri bildiriminizi okumak, yanıtlamak ve hatayı düzeltmek (yalnız siz gönderirseniz)</td><td>E-posta adresiniz, mesajınız, oyun sürümü, cihaz modeli, işletim sistemi, dil</td><td>Google (Gmail)</td></tr>
 </table></div>
-<p><b>Seçenekleriniz:</b> Google'ın izin formu Türkiye'de çıkmaz; bu nedenle burada oyun istatistikleri ve reklamlar şu an ayrıca sorulmadan çalışır. Android'de reklam kimliğinizi cihaz ayarlarından silebilirsiniz; iPhone'da takibi cihaz ayarlarından kapatabilirsiniz.</p>
+<p><b>Seçenekleriniz:</b> Google'ın Avrupa'daki izin formu Türkiye'de çıkmaz; bu nedenle burada oyun istatistikleri ve reklamlar şu an ayrıca sorulmadan çalışır. iPhone'da yalnız reklam tanımlayıcısı (IDFA) için Apple'ın takip sorusu çıkar. Android'de reklam kimliğinizi cihaz ayarlarından silebilirsiniz; iPhone'da takibi cihaz ayarlarından kapatabilirsiniz.</p>
 <p><b>Yurt dışına aktarım:</b> kendi sunucumuz yoktur. Yukarıdaki veriler, tabloda yazan amaçlarla sınırlı olarak Türkiye dışındaki şu alıcılara gider: Google LLC ve bağlı şirketleri (ABD ve Google'ın veri merkezi bulunan diğer ülkeler); Apple (iPhone'da; ABD ve diğer ülkeler); Unity Technologies (ABD ve diğer ülkeler); GitHub (ABD). Google, reklam verilerini kendi amaçları için ayrı bir veri sorumlusu olarak da işler (<a href="https://policies.google.com/technologies/partner-sites">ayrıntı</a>). Verilerinizi satmayız.</p>
 <p><b>Ne kadar saklanır?</b> Google'da oyun istatistikleri: kuruluma bağlı kayıtlar 2 ay. Reklam ve satın alma sistemi verilerini Google ve Unity kendi politikasındaki süre boyunca saklar. Geri bildirimler konu kapanınca silinir. Cihazınızdaki oyun verileri oyunu kaldırınca silinir; varsa cihaz yedeğinizdeki ya da bulut kaydınızdaki kopya siz silene kadar kalır.</p>
 <p><b>Haklarınız (md. 11):</b></p>
